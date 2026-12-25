@@ -4,6 +4,7 @@ BSc Computer Science student at SZABIST University, Islamabad. I build small, op
 
 ## Flagship projects
 
+- [Pakistan Student AI Toolkit](https://github.com/alimuhammadhere/pakistan-student-ai-toolkit) - Offline, zero-dependency AI tools for students. First tool: TF-IDF study-notes summarizer for English and Roman Urdu, built for basic laptops and low bandwidth. 20 unit tests.
 - [Karakoram Glacier Anomaly](https://github.com/alimuhammadhere/karakoram-glacier-anomaly) - Why some Karakoram glaciers advance or surge while nearby glaciers retreat. Python, tests, chart, plain-English README, honest limitations.
 - [FocusFlow Study Tracker](https://github.com/alimuhammadhere/focusflow-study-tracker) - Zero-dependency command-line study and GPA tracker for university students, with unit tests and local JSON storage.
 - [Hunza River Melt Flow](https://github.com/alimuhammadhere/hunza-river-melt-flow) - Separating snowmelt and glacier melt in Hunza river flow with a degree-day model.
